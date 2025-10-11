@@ -1,4 +1,4 @@
-package Assignment;
+package Assignment03;
 import java.util.Scanner;
 
 public class ScannerExp {

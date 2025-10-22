@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/JavaOJT.iml" filepath="$PROJECT_DIR$/JavaOJT.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/ojt.iml" filepath="$PROJECT_DIR$/.idea/ojt.iml" />
     </modules>
   </component>
 </project>
